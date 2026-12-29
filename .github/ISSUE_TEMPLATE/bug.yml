@@ -1,0 +1,32 @@
+name: Bug report
+description: Report incorrect audit results or crashes
+labels: [bug]
+body:
+  - type: textarea
+    id: layout
+    attributes:
+      label: Listing folder layout
+      description: File names only — do not attach proprietary assets.
+      placeholder: |
+        title.txt
+        description.md
+        images/cover.png
+    validations:
+      required: true
+  - type: input
+    id: command
+    attributes:
+      label: Command you ran
+      placeholder: fab-listing-ready ./my-listing --format json
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual output
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected output

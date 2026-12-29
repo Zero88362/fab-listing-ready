@@ -1,0 +1,18 @@
+name: Feature request
+description: Suggest a new check or improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What listing mistake should the tool catch?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed check
+      description: >-
+        How should it be detected from the listing folder? If it relies on a
+        Fab platform limit, link the official documentation.

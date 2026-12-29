@@ -1,0 +1,40 @@
+{
+  "name": "fab-listing-ready",
+  "version": "0.1.0",
+  "description": "A zero-dependency CLI for auditing Epic Fab asset-pack listing materials: title, description, cover and preview images, tags, pricing, version, and AI disclosure.",
+  "type": "module",
+  "bin": {
+    "fab-listing-ready": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node ./src/cli.js",
+    "test": "node --test",
+    "check": "node ./src/cli.js examples/sample-listing --strict"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "fab",
+    "epic-games",
+    "asset-pack",
+    "listing",
+    "audit",
+    "cli",
+    "unreal-engine"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zero88362/fab-listing-ready.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Zero88362/fab-listing-ready/issues"
+  },
+  "homepage": "https://github.com/Zero88362/fab-listing-ready#readme",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ]
+}
